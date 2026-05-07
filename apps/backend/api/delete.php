@@ -75,5 +75,8 @@ try {
   echo json_encode(['success' => true, 'message' => 'Compte supprimé']);
 
 } catch (Exception $e) {
-  echo json_encode(['success' => false, 'message' => 'Erreur serveur: ' . $e->getMessage()]);
+  echo json_encode([
+    'success' => false,
+    'message' => 'Erreur serveur: '  //. $e->getMessage()
+  ]);
 }
